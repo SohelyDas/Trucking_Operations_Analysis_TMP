@@ -1,0 +1,7 @@
+,Hypothesis,N,Spearman rho,p,Holm p,Reject at 5%
+0,Tenure vs MPG,124,0.1166262785208497,0.19706826503993546,1.0,False
+1,Customer detention vs contribution margin,200,0.0683267081677042,0.3363747731014131,1.0,False
+2,Credit terms vs revenue/load,200,0.058918132402841855,0.40725962577939695,1.0,False
+3,Truck age vs downtime,92,0.02969745421481325,0.778698644346849,1.0,False
+4,Truck age vs maintenance cost/mile,92,-0.0029688457712476134,0.9775928580826719,1.0,False
+5,Tenure vs on-time delivery,124,-0.00198269703446154,0.9825637835299227,1.0,False

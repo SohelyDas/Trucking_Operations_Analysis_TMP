@@ -1,0 +1,15 @@
+,table,rows,columns,missing,duplicate rows,duplicate PK
+0,drivers,150,12,124,0,0
+1,trucks,120,11,0,0,0
+2,trailers,180,9,0,0,0
+3,customers,200,8,0,0,0
+4,facilities,50,9,0,0,0
+5,routes,58,9,0,0,0
+6,loads,85410,12,0,0,0
+7,trips,85410,12,5066,0,0
+8,fuel_purchases,196442,11,7868,0,0
+9,maintenance_records,2920,12,0,0,0
+10,delivery_events,170820,11,0,0,0
+11,safety_incidents,170,15,2,0,0
+12,driver_monthly_metrics,4464,9,0,0,0
+13,truck_utilization_metrics,3312,10,0,0,0

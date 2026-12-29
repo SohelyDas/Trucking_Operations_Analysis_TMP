@@ -1,0 +1,21 @@
+,Value
+Loads,85410.0
+Trips,85410.0
+Delivery events,170820.0
+Fuel purchases,196442.0
+Maintenance visits,2920.0
+Reported load revenue USD,262525800.29
+Median load revenue USD,2827.9849999999997
+Revenue skew,0.5302319025409583
+Fleet fuel purchase spend USD,95592992.04
+Estimated consumed fuel cost USD,73888556.97200005
+Maintenance spend USD,5730573.28
+Median maintenance cost USD,1896.045
+Partial contribution USD,180592818.82372785
+Partial contribution margin %,70.1755768300033
+On-time delivery %,44.610701323030085
+All event on-time %,55.669710806697104
+Fleet MPG (distance / used gallons),6.447661512193098
+Trucks aged >=10 in 2024 %,0.0
+Total recorded incidents,170.0
+Attribution-consistent incidents,168.0
